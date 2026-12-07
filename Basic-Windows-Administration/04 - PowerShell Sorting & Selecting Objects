@@ -1,0 +1,46 @@
+# PowerShell - Sorting and Selecting Objects
+
+Today I practised using PowerShell to find commands and organise the information they return.
+
+# What I covered
+
+Get-Help
+
+Used Get-Help to find commands for generating random numbers and displaying the date.
+
+powershell
+Get-Random
+Get-Date
+
+
+Get-Member (gm)
+
+Used `gm` to see what type of object a command returns and what properties are available.
+
+powershell
+Get-Date | gm
+Get-HotFix | gm
+
+
+Select-Object
+
+Used Select-Object to display only the information I wanted.
+
+
+Get-Date | Select-Object DayOfWeek
+
+
+Get-HotFix (found using Help)
+
+Used Get-HotFix to display installed Windows updates.
+
+
+Get-HotFix
+
+
+I then selected specific information and sorted the results by installation date.
+
+powershell
+Get-Hotfix | Select-Object InstalledOn,InstalledBy,HotFixID | Sort-Object InstalledOn -Descending
+
+
